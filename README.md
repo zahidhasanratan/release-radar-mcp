@@ -6,7 +6,17 @@
 
 See PRD: [`mcp-brief-release-radar-mcp.md`](./mcp-brief-release-radar-mcp.md).
 
-**GitHub:** clone or rename this folder to `release-radar-mcp` if you like — the npm package name is already `release-radar-mcp`. If an empty `release-radar-mcp/` folder remains from a local move, you can delete it; Git does not track empty directories.
+**Repository layout:** the app and `package.json` live at the **repo root** (not in a nested `release-radar-mcp/` folder). You can rename the folder on disk from `mcpserver` to `release-radar-mcp` to match the package name. If an empty `release-radar-mcp/` folder is left over from a move, delete it locally — Git does not track empty directories.
+
+### Push to GitHub
+
+```bash
+git remote add origin https://github.com/YOUR_USER/release-radar-mcp.git
+git branch -M main
+git push -u origin main
+```
+
+Create the empty repo on GitHub first, or use `gh repo create release-radar-mcp --private --source=. --push`.
 
 ## Hosted on MCPize
 
