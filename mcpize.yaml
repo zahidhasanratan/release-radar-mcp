@@ -1,0 +1,16 @@
+version: 1
+name: release-radar-mcp
+description: Weekly-style changelog digest from npm lockfiles and GitHub releases
+runtime: typescript
+entry: src/index.ts
+
+build:
+  install: npm ci
+  command: npm run build
+
+startCommand:
+  type: http
+  command: node dist/index.js
+
+configSchema:
+  source: code

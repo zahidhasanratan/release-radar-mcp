@@ -1,0 +1,44 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# MCPize local (machine-specific; do not commit)
+.mcpize/
+
+# Cursor / local IDE (optional skills & rules — not part of the app)
+.cursor/
+
+# Temp / scratch
+_mcpize-skills-tmp/
+*.tmp
+.cache/
+
+# IDE (keep .vscode if you want shared settings — uncomment to ignore)
+# .vscode/
+
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# TypeScript
+*.tsbuildinfo
+
+# Test / coverage
+coverage/
